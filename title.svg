@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4416 1056">
+<defs>
+<linearGradient id="silver" x2="0" y2="1"><stop stop-color="#faf8ed"/><stop offset=".5" stop-color="#86817f"/><stop offset=".68" stop-color="#fff"/><stop offset="1" stop-color="#b7aba0"/></linearGradient>
+<mask id="cut"><rect x="48" y="48" width="2115" height="960" fill="white"/>
+<text x="100" y="855" font-family="Arial,sans-serif" font-size="920" font-weight="900" textLength="2010" lengthAdjust="spacingAndGlyphs">ORBIT</text></mask>
+</defs>
+<g fill="url(#silver)"><rect width="2170" height="1056" mask="url(#cut)"/>
+<rect x="2220" y="48" width="2148" height="45"/><rect x="2220" y="963" width="2148" height="45"/>
+<text x="2220" y="853" font-family="Arial,sans-serif" font-size="910" font-weight="900" textLength="2148" lengthAdjust="spacingAndGlyphs">PORTFOLIO</text></g></svg>
